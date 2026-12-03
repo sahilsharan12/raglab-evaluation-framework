@@ -385,3 +385,18 @@ against saved runs. The review, file hashes and proposed publication commands
 are recorded in the [security and release review](docs/TASK010B_RELEASE_REVIEW.md#task-011-final-review).
 No benchmarks, model downloads or prior QA were repeated. No commit, push or
 publication occurred.
+
+## Task 012 — public source release
+
+RAGLab v1.0.0 was published from commit
+`17bad78d57d6341fa6b00c25f980a7ea37abb25d`, containing 206 reviewed files.
+GitHub recognizes the MIT license and serves the README on `main`.
+Hosted CI passed the build, non-root container smoke, lint, formatting,
+lockfile and test jobs. The informational dependency audit reported seven
+known advisories. The image publishing job was skipped. The release
+contains GitHub's generated source archives. The workbench image remains
+intended for trusted local use.
+
+[Public repository](https://github.com/sahilsharan12/raglab-evaluation-framework)
+· [Hosted CI](https://github.com/sahilsharan12/raglab-evaluation-framework/actions/runs/47114696902)
+· [v1.0.0 source release](https://github.com/sahilsharan12/raglab-evaluation-framework/releases/tag/v1.0.0)
