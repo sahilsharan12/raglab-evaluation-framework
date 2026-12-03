@@ -1,0 +1,200 @@
+RAGLAB PRACTICAL GUIDE — FROM 100 DOWNLOADED PDFs TO A TESTED RAG SYSTEM
+
+Start here: Work from the RAGLab repository root in a Bash terminal. Replace the
+example folder and questions with yours. Paste one numbered step at a time.
+This guide uses the existing local Ollama models and keeps your PDF collection
+separate from RAGLab's sample and GeoAI data.
+
+1. SET UP AND CHECK YOUR INPUTS
+-------------------------------
+    uv sync --locked --extra application --extra retrieval --extra experimentation --extra judges
+    ollama list
+    PDF_DIR="/absolute/path/to/your_downloaded_pdfs"
+    WORK="runs/my-pdfs-v1"
+    mkdir -p "$WORK"
+    find "$PDF_DIR" -type f -iname '*.pdf' | wc -l
+
+uv installs the versions recorded in uv.lock. Ollama should already be running
+and list nomic-embed-text and qwen3.5:9b for the commands below. Start Ollama in
+another terminal with 'ollama serve' if the local service is down. Keep raw PDFs,
+extracted text, labels and answers within your approved local workspace. Check
+which PDFs you can process, and move excluded PDFs out of PDF_DIR before running
+step 2. The count can be smaller than 100.
+
+2. EXTRACT SEARCHABLE TEXT AND KEEP PAGE PROVENANCE
+--------------------------------------------------
+The RAGLab query CLI takes UTF-8 text files. This preparation script uses the
+project's existing pypdf dependency. It gives each accepted PDF a stable text
+filename, records its SHA-256, and maps character offsets to PDF page numbers.
+Folders with the same PDF filename are handled independently. Identical PDF bytes
+are skipped as duplicates.
+
+cat > "$WORK/extract.py" <<'PY'
+import hashlib
+import json
+import sys
+from pathlib import Path
+
+from pypdf import PdfReader
+
+source = Path(sys.argv[1]).resolve(strict=True)
+target = Path(sys.argv[2])
+pdfs = sorted(p for p in source.rglob("*") if p.is_file() and p.suffix.lower() == ".pdf")
+if not pdfs:
+    raise SystemExit("No PDFs found. Check PDF_DIR.")
+docs = target / "documents"
+docs.mkdir(parents=True, exist_ok=False)
+report = []
+seen = set()
+for pdf in pdfs:
+    relative = pdf.relative_to(source).as_posix()
+    row = {"pdf": relative}
+    report.append(row)
+    try:
+        digest = hashlib.sha256(pdf.read_bytes()).hexdigest()
+        row["pdf_sha256"] = digest
+        if digest in seen:
+            row["status"] = "duplicate"
+            continue
+        reader = PdfReader(pdf)
+        if reader.is_encrypted:
+            row["status"] = "encrypted"
+            continue
+        parts, spans, empty_pages = [], [], []
+        offset = 0
+        for number, page in enumerate(reader.pages, 1):
+            text = (page.extract_text() or "").replace("\r\n", "\n").replace("\r", "\n").strip()
+            if not text:
+                empty_pages.append(number)
+                continue
+            spans.append({"page": number, "start": offset, "end": offset + len(text)})
+            parts.append(text + "\n\n")
+            offset += len(text) + 2
+        row.update(page_count=len(reader.pages), empty_pages=empty_pages)
+        if not parts:
+            row["status"] = "no_extractable_text"
+            continue
+        name = f"pdf-{digest}.txt"
+        content = "".join(parts).encode("utf-8")
+        (docs / name).write_bytes(content)
+        row.update(status="extracted", document=name, pages=spans,
+                   text_sha256=hashlib.sha256(content).hexdigest())
+        seen.add(digest)
+    except Exception as exc:
+        row.update(status="error", error_type=type(exc).__name__)
+(target / "extraction.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+for status in sorted({row["status"] for row in report}):
+    print(status, sum(row["status"] == status for row in report))
+PY
+uv run --locked --no-sync python "$WORK/extract.py" "$PDF_DIR" "$WORK"
+
+Inspect extraction.json and sample the extracted TXT
+against the originals. Check scanned pages, tables, equations, and multi-column
+reading order. If pages need OCR, use an approved local OCR workflow first,
+verify the resulting text against the pages, and extract the revised PDFs into a
+new WORK directory such as runs/my-pdfs-v2. Move any untrustworthy output out of
+documents/ before indexing and record the exclusion. The script deliberately
+refuses to overwrite the existing documents folder. Keep it with extraction.json.
+
+3. RUN A FIRST QUERY
+--------------------
+    QUESTION="Replace this with a question you checked in one of the PDFs"
+    uv run --locked --no-sync python -m raglab \
+      --config configs/default.yaml --pipeline dense \
+      --question "$QUESTION" "$WORK"/documents/*.txt > "$WORK/first-answer.json"
+
+Dense retrieval splits each TXT into chunks, embeds them with Nomic, embeds
+your question, and ranks the closest chunks. Qwen receives the question and the
+selected evidence. Read the answer and cited chunk IDs in first-answer.json.
+Under retrieved, check the top chunks and trace their PDF filenames via chunk
+metadata and extraction.json. Compare the chunk's start_char/end_char to the
+page ranges. These ranges are zero-based and end-exclusive. They map to pages
+in canonical extracted text, while page numbers count from 1 in the PDF file.
+A chunk spanning a page break can correspond to more than one PDF page.
+
+4. COMPARE AND KEEP THE INDEXING COST UNDER CONTROL
+--------------------------------------------------
+    uv run --locked --no-sync python -m raglab --list-pipelines
+    uv run --locked --no-sync python -m raglab \
+      --config configs/default.yaml --pipeline dense --pipeline sparse --pipeline hybrid \
+      --question "$QUESTION" "$WORK"/documents/*.txt > "$WORK/comparison.json"
+
+Dense ranks by meaning. Sparse BM25 helps with exact terminology and IDs.
+Hybrid combines the two rankings. Keep the same question and inputs when
+comparing retrieval, citations, latency, and answer fidelity. Indexing happens
+before querying, so compare indexing_ms and query timings separately.
+
+For repeated runs, copy configs/default.yaml to "$WORK/config.yaml". Inside its
+existing dense block add cache_dir: .cache/my-pdfs-v1. In the existing ollama
+block add embedding_revision with the full installed Nomic digest. The local
+command below returns the model inventory, including full digests. Copy the
+digest for the exact model tag in the YAML, and update it if the model changes.
+
+    curl -fsS http://127.0.0.1:11434/api/tags
+    cp configs/default.yaml "$WORK/config.yaml"
+
+Run the same query with --config "$WORK/config.yaml". The CLI still starts a new
+process each time. The cache can reuse eligible work, and the benchmark command
+below reuses one index per configuration for its cases. After a baseline,
+try changing dense.chunking.strategy to recursive, semantic, or parent_child
+in separate config copies. Chunk size and overlap are in characters. Parent
+context can increase prompt size. Tune top_k on validation cases and change
+one setting at a time.
+
+5. BENCHMARK USING QUESTIONS YOU CAN VERIFY
+------------------------------------------
+Write a few questions first. For each, check an exact supporting passage in
+the original PDF and write a reference answer yourself. To get the source ID,
+replace the example file with one of the TXT files in your documents directory:
+
+    TXT="$WORK/documents/REPLACE_WITH_ACTUAL_FILENAME.txt"
+    uv run --locked --no-sync python -c 'from pathlib import Path; import sys; from raglab.ingestion.text import text_document_id; p = Path(sys.argv[1]); print(text_document_id(p.name, p.read_text(encoding="utf-8")))' "$TXT"
+
+Save validation.jsonl in WORK with one JSON object per line. Replace every
+placeholder with your verified question, answer and source ID:
+
+    {"case_id":"pdf-val-001","question":"Verified question","reference_answer":"Verified answer","expected_source_ids":["paste-source-id-here"]}
+
+    uv run --locked --no-sync python -m raglab.experiments.dense_benchmark \
+      --config configs/default.yaml --pipeline dense --pipeline sparse \
+      --cases "$WORK/validation.jsonl" --output "$WORK/validation-results.jsonl" \
+      "$WORK"/documents/*.txt
+
+This quick benchmark checks labeled source retrieval and reports ranking
+metrics. Read the generated answers and citations against your references.
+For a formal benchmark, record exact text ranges and required evidence groups,
+including multiple passages when the answer needs independent facts. Include
+unanswerable questions in a separate review or in a proper prepared dataset
+using the project's prepared schema. Judge them relative to your selected
+corpus. Group near-duplicate questions and passages when assigning splits.
+Tune on validation and keep held-out questions and labels out of tuning. Never
+put answer keys or rubric files under documents/.
+
+6. USE THE UI WITH YOUR OWN CORPUS
+----------------------------------
+    bash scripts/workbench.sh start
+    bash scripts/workbench.sh status
+
+Dashboard: http://127.0.0.1:8501
+API docs:  http://127.0.0.1:8000/docs
+MLflow:    http://127.0.0.1:5000
+
+The shipped UI only recognizes the bundled Sample and GeoAI catalogs. You can
+already run your PDFs through the CLI above. For a UI rollout, add a dedicated
+corpus ID to CorpusName in raglab_app/contracts.py. Register the fixed corpus
+root and verify a manifest of TXT checksums in raglab_app/catalog.py. Add its
+provenance and catalog entry so the Playground and Architecture Lab selectors
+can find it. Use extraction.json to map citations to the original PDF pages.
+Keep arbitrary file paths out of API requests. For queued benchmark jobs,
+register a separate prepared validation dataset and test its split boundary.
+The basic JSONL from step 5 runs through the CLI. Its results need an approved
+artifact integration before they can appear in the dashboard's Evaluation page.
+
+Before deploying UI changes, test corpus listing, a known citation, invalid
+paths/checksums, and corpus isolation. Use the locked checks below. Shut down
+with the last command when you're done.
+
+    uv run --locked --no-sync ruff check .
+    uv run --locked --no-sync ruff format --check .
+    uv run --locked --no-sync pytest
+    bash scripts/workbench.sh stop

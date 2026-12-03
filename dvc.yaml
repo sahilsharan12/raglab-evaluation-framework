@@ -1,0 +1,60 @@
+stages:
+  development_corpus:
+    cmd: python scripts/task008_dvc.py corpus
+    deps:
+      - scripts/task008_dvc.py
+      - src/raglab/experiments/comparison.py
+      - src/raglab/datasets/prepared.py
+      - src/raglab/ingestion/text.py
+      - tests/fixtures/task007_challenge.json
+    outs:
+      - artifacts/task008-dvc/corpus
+  development_dataset:
+    cmd: python scripts/task008_dvc.py dataset
+    deps:
+      - scripts/task008_dvc.py
+      - src/raglab/experiments/comparison.py
+      - src/raglab/datasets/prepared.py
+      - src/raglab/ingestion/text.py
+      - artifacts/task008-dvc/corpus
+      - tests/fixtures/task007_challenge.json
+    outs:
+      - artifacts/task008-dvc/dataset
+  development_index:
+    cmd: python scripts/task008_dvc.py index
+    deps:
+      - scripts/task008_dvc.py
+      - src/raglab/chunking/strategies.py
+      - src/raglab/chunking/fixed.py
+      - src/raglab/ingestion/text.py
+      - src/raglab/config.py
+      - artifacts/task008-dvc/dataset
+    outs:
+      - artifacts/task008-dvc/index.json
+  development_evaluation:
+    cmd: python scripts/task008_dvc.py evaluation
+    deps:
+      - scripts/task008_dvc.py
+      - src/raglab/retrieval/local.py
+      - src/raglab/evaluation/retrieval.py
+      - src/raglab/evaluation/geoai.py
+      - artifacts/task008-dvc/dataset
+      - artifacts/task008-dvc/index.json
+    outs:
+      - artifacts/task008-dvc/evaluation.json
+  private_local_snapshot:
+    cmd: python scripts/task008_dvc.py snapshot
+    frozen: true
+    deps:
+      - scripts/task008_dvc.py
+      - data/manifests/sources.json
+      - data/manifests/geoai/sources.json
+      - data/manifests/geoai/expansion-task005.json
+      - data/processed/geoai/geoai-expanded-task005-v1/manifest.json
+      - data/benchmarks/prepared/task005-v1/geoai-retrieval-corpus.json
+      - data/benchmarks/prepared/task005-v1/geoai/validation
+      - data/benchmarks/prepared/task005-v1/squad/validation
+      - data/benchmarks/prepared/task005-v1/hotpotqa/validation
+      - data/benchmarks/prepared/task005-v1/ragbench/validation
+    outs:
+      - artifacts/task008-dvc/snapshot

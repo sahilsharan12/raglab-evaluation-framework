@@ -1,0 +1,7 @@
+# 01. Naive dense RAG
+pipeline:
+  name: dense
+  dense_backend: numpy
+dense:
+  generation:
+    context_window: 8192

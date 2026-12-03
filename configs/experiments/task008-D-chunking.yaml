@@ -1,0 +1,27 @@
+base_config: configs/experiments/task008-base.yaml
+challenge: null
+max_cases_per_dataset: 100
+prepared_validation:
+- data/benchmarks/prepared/task005-v1/squad/validation
+- data/benchmarks/prepared/task005-v1/hotpotqa/validation
+- data/benchmarks/prepared/task005-v1/ragbench/validation
+- data/benchmarks/prepared/task005-v1/geoai/validation
+max_run_seconds: 3600
+max_run_llm_calls: 256
+experiments:
+- id: fixed
+  architecture: dense
+  chunking:
+    strategy: fixed
+- id: recursive
+  architecture: dense
+  chunking:
+    strategy: recursive
+- id: semantic
+  architecture: dense
+  chunking:
+    strategy: semantic
+- id: parent_child
+  architecture: dense
+  chunking:
+    strategy: parent_child

@@ -1,0 +1,17 @@
+study_name: task008-retrieval-smoke
+seed: 19
+trials: 4
+timeout_seconds: 100
+trial_timeout_seconds: 30
+objectives: [evidence_group_recall, mrr, latency_ms]
+top_k: [1, 3]
+size: [96, 250]
+overlap: [0, 25]
+relevance_thresholds:
+  hybrid: [0.0, 0.02]
+matrix:
+  base_config: configs/experiments/task008-base.yaml
+  experiments:
+    - id: hybrid
+      architecture: hybrid
+      cases: [challenge-fact, challenge-multi-hop, challenge-numerical]

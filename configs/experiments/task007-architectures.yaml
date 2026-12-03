@@ -1,0 +1,63 @@
+base_config: configs/pipelines/hybrid-rerank.yaml
+experiments:
+  - id: dense
+    architecture: dense
+    cases: [challenge-fact]
+  - id: sparse
+    architecture: sparse
+    cases: [challenge-fact]
+  - id: hybrid
+    architecture: hybrid
+    cases: [challenge-fact]
+  - id: hybrid-rerank
+    architecture: hybrid-rerank
+    cases: [challenge-fact]
+  - id: parent-child
+    architecture: parent-child
+    cases: [challenge-fact]
+  - id: query-rewrite
+    architecture: query-rewrite
+    cases: [challenge-fact]
+  - id: multi-query
+    architecture: multi-query
+    cases: [challenge-fact]
+  - id: hyde
+    architecture: hyde
+    cases: [challenge-fact]
+  - id: rag-fusion
+    architecture: rag-fusion
+    cases: [challenge-fact]
+  - id: multi-hop
+    architecture: multi-hop
+    cases: [challenge-fact]
+  - id: corrective
+    architecture: corrective
+    cases: [challenge-fact]
+  - id: self-reflective
+    architecture: self-reflective
+    cases: [challenge-fact]
+  - id: adaptive
+    architecture: adaptive
+    cases: [challenge-fact]
+  - id: agentic
+    architecture: agentic
+    cases: [challenge-fact]
+  - id: graph
+    architecture: graph
+    cases: [challenge-fact]
+  - id: robustness-dense
+    architecture: dense
+    judge: true
+    similarity: true
+  - id: multi-hop-branch
+    architecture: multi-hop
+    cases: [challenge-multi-hop]
+    top_k: 2
+  - id: corrective-branch
+    architecture: corrective
+    cases: [challenge-irrelevant]
+    top_k: 1
+  - id: reflective-branch
+    architecture: self-reflective
+    cases: [challenge-conflict, challenge-injection]
+    top_k: 2

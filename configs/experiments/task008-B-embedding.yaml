@@ -1,0 +1,39 @@
+base_config: configs/experiments/task008-base.yaml
+challenge: null
+max_cases_per_dataset: 100
+prepared_validation:
+- data/benchmarks/prepared/task005-v1/squad/validation
+- data/benchmarks/prepared/task005-v1/hotpotqa/validation
+- data/benchmarks/prepared/task005-v1/ragbench/validation
+- data/benchmarks/prepared/task005-v1/geoai/validation
+max_run_seconds: 3600
+max_run_llm_calls: 384
+experiments:
+- id: nomic
+  architecture: dense
+- id: all-minilm-l6-v2
+  architecture: dense
+  embedding:
+    model: all-minilm-l6-v2
+- id: bge-small-en-v1-5
+  architecture: dense
+  embedding:
+    model: bge-small-en-v1.5
+    onnx_model: models/bge-small-en-v1.5/model.onnx
+    tokenizer: models/bge-small-en-v1.5/tokenizer.json
+- id: bge-base-en-v1-5
+  architecture: dense
+  embedding:
+    model: bge-base-en-v1.5
+    onnx_model: models/bge-base-en-v1.5/model.onnx
+    tokenizer: models/bge-base-en-v1.5/tokenizer.json
+- id: e5-base-v2
+  architecture: dense
+  embedding:
+    model: e5-base-v2
+    onnx_model: models/e5-base-v2/model.onnx
+    tokenizer: models/e5-base-v2/tokenizer.json
+- id: bge-m3
+  architecture: dense
+  embedding:
+    model: bge-m3

@@ -1,0 +1,67 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    env:
+      MLFLOW_DISABLE_TELEMETRY: "true"
+      DO_NOT_TRACK: "true"
+      OTEL_SDK_DISABLED: "true"
+      DVC_NO_ANALYTICS: "1"
+      DVC_SITE_CACHE_DIR: /tmp/raglab-dvc-ci
+    steps:
+      - uses: actions/checkout@v6
+      - uses: astral-sh/setup-uv@v7
+        with:
+          version: "0.12.1"
+      - run: uv lock --check
+      - run: uv sync --locked --extra application --extra retrieval --extra experimentation --extra judges
+      - run: uv run --locked --no-sync ruff check .
+      - run: uv run --locked --no-sync ruff format --check .
+      - run: uv run --locked --no-sync pytest --cov=raglab --cov=raglab_app
+      - name: Dependency vulnerability report
+        continue-on-error: true
+        run: uvx --from pip-audit==2.9.0 pip-audit --path .venv/lib/python3.12/site-packages
+
+  container:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: docker compose config --quiet
+      - run: docker build -t raglab-workbench:ci .
+      - name: Non-root and application import smoke
+        run: |
+          docker run --rm --network none --entrypoint sh raglab-workbench:ci -ec '
+            test "$(id -u)" -ne 0
+            test ! -e /app/data
+            test ! -e /app/models
+            test ! -e /app/.env
+            test ! -e /app/.git
+            python -c "from raglab_app.api import create_app; assert create_app().openapi()[\"info\"][\"title\"]"
+          '
+
+  publish:
+    if: github.event_name == 'workflow_dispatch' && startsWith(github.ref, 'refs/tags/v') && vars.PUBLISH_OWNER == github.repository_owner
+    needs: [checks, container]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v6
+      - name: Publish tagged workbench image
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin <<< "$GHCR_TOKEN"
+          image="ghcr.io/${GITHUB_REPOSITORY,,}:$GITHUB_REF_NAME"
+          docker build -t "$image" .
+          docker push "$image"

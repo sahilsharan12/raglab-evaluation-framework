@@ -1,0 +1,7 @@
+# 07. Multi-query score aggregation
+pipeline:
+  name: multi-query
+  dense_backend: numpy
+dense:
+  generation:
+    context_window: 8192

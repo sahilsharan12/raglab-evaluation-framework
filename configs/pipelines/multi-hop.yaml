@@ -1,0 +1,7 @@
+# 10. Bounded iterative multi-hop
+pipeline:
+  name: multi-hop
+  dense_backend: numpy
+dense:
+  generation:
+    context_window: 8192

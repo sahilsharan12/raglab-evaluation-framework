@@ -1,0 +1,4 @@
+[core]
+    no_scm = True
+    analytics = false
+    check_update = false

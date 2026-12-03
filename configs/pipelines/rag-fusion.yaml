@@ -1,0 +1,7 @@
+# 09. Multi-query reciprocal rank fusion
+pipeline:
+  name: rag-fusion
+  dense_backend: numpy
+dense:
+  generation:
+    context_window: 8192

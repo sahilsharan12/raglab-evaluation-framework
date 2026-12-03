@@ -1,0 +1,184 @@
+schema: '2.0'
+stages:
+  development_corpus:
+    cmd: python scripts/task008_dvc.py corpus
+    deps:
+    - path: scripts/task008_dvc.py
+      hash: md5
+      md5: 2dc2e208c8cace9945d590128cdb5ab4
+      size: 6820
+    - path: src/raglab/datasets/prepared.py
+      hash: md5
+      md5: cd8a39115b220939abe940e217c01aed
+      size: 12454
+    - path: src/raglab/experiments/comparison.py
+      hash: md5
+      md5: 80ff718a52397dca654620828b10d354
+      size: 28905
+    - path: src/raglab/ingestion/text.py
+      hash: md5
+      md5: fd428bcd435da459867d64b2a466402a
+      size: 2112
+    - path: tests/fixtures/task007_challenge.json
+      hash: md5
+      md5: 69d081c44ddad795ad2ee65f6382737b
+      size: 2617
+    outs:
+    - path: artifacts/task008-dvc/corpus
+      hash: md5
+      md5: fae03157db28c6bd711304ce41435a43.dir
+      size: 2874
+      nfiles: 13
+  development_dataset:
+    cmd: python scripts/task008_dvc.py dataset
+    deps:
+    - path: artifacts/task008-dvc/corpus
+      hash: md5
+      md5: fae03157db28c6bd711304ce41435a43.dir
+      size: 2874
+      nfiles: 13
+    - path: scripts/task008_dvc.py
+      hash: md5
+      md5: 2dc2e208c8cace9945d590128cdb5ab4
+      size: 6820
+    - path: src/raglab/datasets/prepared.py
+      hash: md5
+      md5: cd8a39115b220939abe940e217c01aed
+      size: 12454
+    - path: src/raglab/experiments/comparison.py
+      hash: md5
+      md5: 80ff718a52397dca654620828b10d354
+      size: 28905
+    - path: src/raglab/ingestion/text.py
+      hash: md5
+      md5: fd428bcd435da459867d64b2a466402a
+      size: 2112
+    - path: tests/fixtures/task007_challenge.json
+      hash: md5
+      md5: 69d081c44ddad795ad2ee65f6382737b
+      size: 2617
+    outs:
+    - path: artifacts/task008-dvc/dataset
+      hash: md5
+      md5: e358a20fdfde6af515fd16c2b40ae615.dir
+      size: 9947
+      nfiles: 16
+  development_index:
+    cmd: python scripts/task008_dvc.py index
+    deps:
+    - path: artifacts/task008-dvc/dataset
+      hash: md5
+      md5: e358a20fdfde6af515fd16c2b40ae615.dir
+      size: 9947
+      nfiles: 16
+    - path: scripts/task008_dvc.py
+      hash: md5
+      md5: 2dc2e208c8cace9945d590128cdb5ab4
+      size: 6820
+    - path: src/raglab/chunking/fixed.py
+      hash: md5
+      md5: f73257f47dc3f9e69be14b1e5121377b
+      size: 926
+    - path: src/raglab/chunking/strategies.py
+      hash: md5
+      md5: 6330f25a6b2f40580f8663426ba746c2
+      size: 4935
+    - path: src/raglab/config.py
+      hash: md5
+      md5: e3c205e382e5c4f0adfd86ef55df68a9
+      size: 4680
+    - path: src/raglab/ingestion/text.py
+      hash: md5
+      md5: fd428bcd435da459867d64b2a466402a
+      size: 2112
+    outs:
+    - path: artifacts/task008-dvc/index.json
+      hash: md5
+      md5: 6f8b9a4bed29f279a309eaaac1b5bbcb
+      size: 6128
+  development_evaluation:
+    cmd: python scripts/task008_dvc.py evaluation
+    deps:
+    - path: artifacts/task008-dvc/dataset
+      hash: md5
+      md5: e358a20fdfde6af515fd16c2b40ae615.dir
+      size: 9947
+      nfiles: 16
+    - path: artifacts/task008-dvc/index.json
+      hash: md5
+      md5: 6f8b9a4bed29f279a309eaaac1b5bbcb
+      size: 6128
+    - path: scripts/task008_dvc.py
+      hash: md5
+      md5: 2dc2e208c8cace9945d590128cdb5ab4
+      size: 6820
+    - path: src/raglab/evaluation/geoai.py
+      hash: md5
+      md5: 641c7ba6b167c6d61e9729dc5a8e9f5d
+      size: 15848
+    - path: src/raglab/evaluation/retrieval.py
+      hash: md5
+      md5: eed306d21837977a8e61e9d13160832b
+      size: 2403
+    - path: src/raglab/retrieval/local.py
+      hash: md5
+      md5: 840c7a2a504c99c755494efe29895ea1
+      size: 6011
+    outs:
+    - path: artifacts/task008-dvc/evaluation.json
+      hash: md5
+      md5: 03080b6cd46cd2b96c08e6aa476f7d09
+      size: 2845
+  private_local_snapshot:
+    cmd: python scripts/task008_dvc.py snapshot
+    deps:
+    - path: data/benchmarks/prepared/task005-v1/geoai-retrieval-corpus.json
+      hash: md5
+      md5: 96313cb35830908891a08e594ecd201b
+      size: 12171
+    - path: data/benchmarks/prepared/task005-v1/geoai/validation
+      hash: md5
+      md5: 18cf736e4a4600f46e782ab734f6e6ec.dir
+      size: 99961
+      nfiles: 16
+    - path: data/benchmarks/prepared/task005-v1/hotpotqa/validation
+      hash: md5
+      md5: 2fb73d5881613d21a14007848f6d6414.dir
+      size: 236463
+      nfiles: 206
+    - path: data/benchmarks/prepared/task005-v1/ragbench/validation
+      hash: md5
+      md5: 2bc5eba31d193361c6ac3777cb949024.dir
+      size: 15562
+      nfiles: 16
+    - path: data/benchmarks/prepared/task005-v1/squad/validation
+      hash: md5
+      md5: 9815e88f050c6af2f279c71aa3d710d7.dir
+      size: 52483
+      nfiles: 31
+    - path: data/manifests/geoai/expansion-task005.json
+      hash: md5
+      md5: 19d6ed3ce77b79d2ffc05d86fc8141ae
+      size: 42691
+    - path: data/manifests/geoai/sources.json
+      hash: md5
+      md5: 9f8daf371f2bb9c9e4db5bbe49c23fc0
+      size: 13992
+    - path: data/manifests/sources.json
+      hash: md5
+      md5: ed81bd5d8dc3309cf15ae1d7950c40d5
+      size: 1328
+    - path: data/processed/geoai/geoai-expanded-task005-v1/manifest.json
+      hash: md5
+      md5: 58a819162d78ff95b64da8aaba58ac87
+      size: 688
+    - path: scripts/task008_dvc.py
+      hash: md5
+      md5: 2dc2e208c8cace9945d590128cdb5ab4
+      size: 6820
+    outs:
+    - path: artifacts/task008-dvc/snapshot
+      hash: md5
+      md5: 7d48b728375f909c26478e647223f7f4.dir
+      size: 1016872
+      nfiles: 328

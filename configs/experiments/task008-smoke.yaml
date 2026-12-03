@@ -1,0 +1,10 @@
+base_config: configs/experiments/task008-base.yaml
+max_run_seconds: 60
+max_run_llm_calls: 2
+experiments:
+  - id: dense-smoke
+    architecture: dense
+    cases: [challenge-fact]
+  - id: sparse-smoke
+    architecture: sparse
+    cases: [challenge-fact]

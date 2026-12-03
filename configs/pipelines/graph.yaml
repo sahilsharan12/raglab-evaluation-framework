@@ -1,0 +1,7 @@
+# 15. Lightweight GraphRAG-inspired section graph
+pipeline:
+  name: graph
+  dense_backend: numpy
+dense:
+  generation:
+    context_window: 8192

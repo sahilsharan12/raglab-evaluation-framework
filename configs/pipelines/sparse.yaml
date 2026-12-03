@@ -1,0 +1,7 @@
+# 02. BM25 sparse RAG
+pipeline:
+  name: sparse
+  dense_backend: numpy
+dense:
+  generation:
+    context_window: 8192

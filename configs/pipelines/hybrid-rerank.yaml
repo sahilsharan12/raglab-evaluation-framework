@@ -1,0 +1,9 @@
+# 04. Hybrid with local cross-encoder
+pipeline:
+  name: hybrid-rerank
+  dense_backend: numpy
+  cross_encoder_model: models/ms-marco-MiniLM-L6-v2/model.onnx
+  cross_encoder_tokenizer: models/ms-marco-MiniLM-L6-v2/tokenizer.json
+dense:
+  generation:
+    context_window: 8192

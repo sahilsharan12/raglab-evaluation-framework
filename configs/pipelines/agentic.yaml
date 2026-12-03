@@ -1,0 +1,7 @@
+# 14. Bounded local tool-using agent
+pipeline:
+  name: agentic
+  dense_backend: numpy
+dense:
+  generation:
+    context_window: 8192

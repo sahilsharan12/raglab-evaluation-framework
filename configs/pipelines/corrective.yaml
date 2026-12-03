@@ -1,0 +1,7 @@
+# 11. CRAG-inspired corrective retrieval
+pipeline:
+  name: corrective
+  dense_backend: numpy
+dense:
+  generation:
+    context_window: 8192

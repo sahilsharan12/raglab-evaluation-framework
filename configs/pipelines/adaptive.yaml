@@ -1,0 +1,7 @@
+# 13. Adaptive local routing
+pipeline:
+  name: adaptive
+  dense_backend: numpy
+dense:
+  generation:
+    context_window: 8192

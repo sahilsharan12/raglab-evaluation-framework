@@ -1,0 +1,7 @@
+# 08. Hypothetical document retrieval
+pipeline:
+  name: hyde
+  dense_backend: numpy
+dense:
+  generation:
+    context_window: 8192

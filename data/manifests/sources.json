@@ -1,0 +1,33 @@
+{
+  "squad": {
+    "version": "2.0",
+    "split": "dev",
+    "filename": "dev-v2.0.json",
+    "license": "CC-BY-SA-4.0",
+    "homepage": "https://rajpurkar.github.io/SQuAD-explorer/",
+    "urls": ["https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json"]
+  },
+  "hotpotqa": {
+    "version": "v1",
+    "split": "dev-distractor",
+    "filename": "hotpot_dev_distractor_v1.json",
+    "license": "CC-BY-SA-4.0",
+    "homepage": "https://hotpotqa.github.io/",
+    "urls": [
+      "https://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json",
+      "https://huggingface.co/datasets/RAGLAB/data/resolve/main/eval_datasets/HotPotQA/hotpot_dev_distractor_v1.json"
+    ],
+    "sha256": "4e9ecb5c8d3b719f624d66b60f8d56bf227f03914f5f0753d6fa1b359d7104ea"
+  },
+  "ragbench": {
+    "version": "97808f3e5fd16ede40bbff6c2949af8139b2eb7b",
+    "split": "test",
+    "configuration": "hotpotqa",
+    "filename": "hotpotqa-test-first-{limit}.json",
+    "license": "CC-BY-4.0",
+    "upstream_license": "CC-BY-SA-4.0 (HotpotQA)",
+    "homepage": "https://huggingface.co/datasets/galileo-ai/ragbench",
+    "revision_url": "https://huggingface.co/api/datasets/galileo-ai/ragbench",
+    "urls": ["https://datasets-server.huggingface.co/rows?dataset=galileo-ai%2Fragbench&config=hotpotqa&split=test&offset=0&length={limit}"]
+  }
+}

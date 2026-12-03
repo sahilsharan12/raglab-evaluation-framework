@@ -1,0 +1,46 @@
+base_config: configs/pipelines/hybrid-rerank.yaml
+experiments:
+  - id: nomic
+    architecture: dense
+    cases: [challenge-fact]
+    embedding:
+      model: nomic
+  - id: all-minilm-l6-v2
+    architecture: dense
+    cases: [challenge-fact]
+    embedding:
+      model: all-minilm-l6-v2
+  - id: bge-small-en-v1-5
+    architecture: dense
+    cases: [challenge-fact]
+    embedding:
+      model: bge-small-en-v1.5
+      onnx_model: models/bge-small-en-v1.5/model.onnx
+      tokenizer: models/bge-small-en-v1.5/tokenizer.json
+  - id: bge-base-en-v1-5
+    architecture: dense
+    cases: [challenge-fact]
+    embedding:
+      model: bge-base-en-v1.5
+      onnx_model: models/bge-base-en-v1.5/model.onnx
+      tokenizer: models/bge-base-en-v1.5/tokenizer.json
+  - id: e5-base-v2
+    architecture: dense
+    cases: [challenge-fact]
+    embedding:
+      model: e5-base-v2
+      onnx_model: models/e5-base-v2/model.onnx
+      tokenizer: models/e5-base-v2/tokenizer.json
+  - id: bge-m3
+    architecture: dense
+    cases: [challenge-fact]
+    embedding:
+      model: bge-m3
+  - id: gemma3
+    architecture: dense
+    cases: [challenge-fact]
+    generation: gemma3
+  - id: llama3-1
+    architecture: dense
+    cases: [challenge-fact]
+    generation: llama3.1

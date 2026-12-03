@@ -1,0 +1,14 @@
+base_config: configs/experiments/task008-base.yaml
+challenge: null
+max_cases_per_dataset: 100
+prepared_held_out:
+- data/benchmarks/prepared/task005-v1/squad/held-out
+- data/benchmarks/prepared/task005-v1/hotpotqa/held-out
+- data/benchmarks/prepared/task005-v1/ragbench/held-out
+- data/benchmarks/prepared/task005-v1/geoai/held-out
+frozen_configurations: runs/task008-frozen.json
+max_run_seconds: 5400
+max_run_llm_calls: 660
+experiments:
+- id: dense
+  architecture: dense

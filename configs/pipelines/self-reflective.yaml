@@ -1,0 +1,7 @@
+# 12. Self-RAG-inspired support review and revision
+pipeline:
+  name: self-reflective
+  dense_backend: numpy
+dense:
+  generation:
+    context_window: 8192

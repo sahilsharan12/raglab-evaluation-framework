@@ -1,0 +1,17 @@
+ollama:
+  endpoint: http://localhost:11434
+  connect_timeout_seconds: 5
+  timeout_seconds: 120
+  generation_model: "qwen3.5:9b"
+  embedding_model: nomic-embed-text
+dense:
+  chunking:
+    size: 1000
+    overlap: 200
+  embedding_batch_size: 32
+  top_k: 3
+  generation:
+    temperature: 0
+    think: false
+    context_window: 4096
+    max_output_tokens: 512

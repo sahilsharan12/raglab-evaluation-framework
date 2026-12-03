@@ -1,0 +1,7 @@
+# 05. Child retrieval with parent context
+pipeline:
+  name: parent-child
+  dense_backend: numpy
+dense:
+  generation:
+    context_window: 8192

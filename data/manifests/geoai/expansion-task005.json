@@ -1,0 +1,1127 @@
+{
+  "documents": [
+    {
+      "content_markers": [
+        "read"
+      ],
+      "currency": "versioned",
+      "format": "html",
+      "license": "BSD-3-Clause project license; individual content notices may apply",
+      "publication_date": "unknown",
+      "publisher": "Rasterio project",
+      "restrictions": "Retain copyright, license conditions, and disclaimer. Review third-party content separately.",
+      "reuse": "conditional",
+      "slug": "rasterio-reading",
+      "source": "rasterio",
+      "terms_url": "https://github.com/rasterio/rasterio/blob/main/LICENSE.txt",
+      "title": "Reading Datasets",
+      "topics": [
+        "coordinate reference systems",
+        "raster processing"
+      ],
+      "url": "https://rasterio.readthedocs.io/en/stable/topics/reading.html",
+      "version": "stable channel, locally checksum-pinned"
+    },
+    {
+      "content_markers": [
+        "writing"
+      ],
+      "currency": "versioned",
+      "format": "html",
+      "license": "BSD-3-Clause project license; individual content notices may apply",
+      "publication_date": "unknown",
+      "publisher": "Rasterio project",
+      "restrictions": "Retain copyright, license conditions, and disclaimer. Review third-party content separately.",
+      "reuse": "conditional",
+      "slug": "rasterio-writing",
+      "source": "rasterio",
+      "terms_url": "https://github.com/rasterio/rasterio/blob/main/LICENSE.txt",
+      "title": "Writing Datasets",
+      "topics": [
+        "coordinate reference systems",
+        "raster processing"
+      ],
+      "url": "https://rasterio.readthedocs.io/en/stable/topics/writing.html",
+      "version": "stable channel, locally checksum-pinned"
+    },
+    {
+      "content_markers": [
+        "window"
+      ],
+      "currency": "versioned",
+      "format": "html",
+      "license": "BSD-3-Clause project license; individual content notices may apply",
+      "publication_date": "unknown",
+      "publisher": "Rasterio project",
+      "restrictions": "Retain copyright, license conditions, and disclaimer. Review third-party content separately.",
+      "reuse": "conditional",
+      "slug": "rasterio-windowed-rw",
+      "source": "rasterio",
+      "terms_url": "https://github.com/rasterio/rasterio/blob/main/LICENSE.txt",
+      "title": "Windowed reading and writing",
+      "topics": [
+        "coordinate reference systems",
+        "raster processing"
+      ],
+      "url": "https://rasterio.readthedocs.io/en/stable/topics/windowed-rw.html",
+      "version": "stable channel, locally checksum-pinned"
+    },
+    {
+      "content_markers": [
+        "mask"
+      ],
+      "currency": "versioned",
+      "format": "html",
+      "license": "BSD-3-Clause project license; individual content notices may apply",
+      "publication_date": "unknown",
+      "publisher": "Rasterio project",
+      "restrictions": "Retain copyright, license conditions, and disclaimer. Review third-party content separately.",
+      "reuse": "conditional",
+      "slug": "rasterio-masks",
+      "source": "rasterio",
+      "terms_url": "https://github.com/rasterio/rasterio/blob/main/LICENSE.txt",
+      "title": "Nodata Masks",
+      "topics": [
+        "coordinate reference systems",
+        "raster processing"
+      ],
+      "url": "https://rasterio.readthedocs.io/en/stable/topics/masks.html",
+      "version": "stable channel, locally checksum-pinned"
+    },
+    {
+      "content_markers": [
+        "color"
+      ],
+      "currency": "versioned",
+      "format": "html",
+      "license": "BSD-3-Clause project license; individual content notices may apply",
+      "publication_date": "unknown",
+      "publisher": "Rasterio project",
+      "restrictions": "Retain copyright, license conditions, and disclaimer. Review third-party content separately.",
+      "reuse": "conditional",
+      "slug": "rasterio-color",
+      "source": "rasterio",
+      "terms_url": "https://github.com/rasterio/rasterio/blob/main/LICENSE.txt",
+      "title": "Color",
+      "topics": [
+        "coordinate reference systems",
+        "raster processing"
+      ],
+      "url": "https://rasterio.readthedocs.io/en/stable/topics/color.html",
+      "version": "stable channel, locally checksum-pinned"
+    },
+    {
+      "content_markers": [
+        "tags"
+      ],
+      "currency": "versioned",
+      "format": "html",
+      "license": "BSD-3-Clause project license; individual content notices may apply",
+      "publication_date": "unknown",
+      "publisher": "Rasterio project",
+      "restrictions": "Retain copyright, license conditions, and disclaimer. Review third-party content separately.",
+      "reuse": "conditional",
+      "slug": "rasterio-tags",
+      "source": "rasterio",
+      "terms_url": "https://github.com/rasterio/rasterio/blob/main/LICENSE.txt",
+      "title": "Tagging datasets and bands",
+      "topics": [
+        "coordinate reference systems",
+        "raster processing"
+      ],
+      "url": "https://rasterio.readthedocs.io/en/stable/topics/tags.html",
+      "version": "stable channel, locally checksum-pinned"
+    },
+    {
+      "content_markers": [
+        "concurrent"
+      ],
+      "currency": "versioned",
+      "format": "html",
+      "license": "BSD-3-Clause project license; individual content notices may apply",
+      "publication_date": "unknown",
+      "publisher": "Rasterio project",
+      "restrictions": "Retain copyright, license conditions, and disclaimer. Review third-party content separately.",
+      "reuse": "conditional",
+      "slug": "rasterio-concurrency",
+      "source": "rasterio",
+      "terms_url": "https://github.com/rasterio/rasterio/blob/main/LICENSE.txt",
+      "title": "Concurrent processing",
+      "topics": [
+        "coordinate reference systems",
+        "raster processing"
+      ],
+      "url": "https://rasterio.readthedocs.io/en/stable/topics/concurrency.html",
+      "version": "stable channel, locally checksum-pinned"
+    },
+    {
+      "content_markers": [
+        "overviews"
+      ],
+      "currency": "versioned",
+      "format": "html",
+      "license": "BSD-3-Clause project license; individual content notices may apply",
+      "publication_date": "unknown",
+      "publisher": "Rasterio project",
+      "restrictions": "Retain copyright, license conditions, and disclaimer. Review third-party content separately.",
+      "reuse": "conditional",
+      "slug": "rasterio-overviews",
+      "source": "rasterio",
+      "terms_url": "https://github.com/rasterio/rasterio/blob/main/LICENSE.txt",
+      "title": "Overviews",
+      "topics": [
+        "coordinate reference systems",
+        "raster processing"
+      ],
+      "url": "https://rasterio.readthedocs.io/en/stable/topics/overviews.html",
+      "version": "stable channel, locally checksum-pinned"
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdalinfo",
+      "title": "gdalinfo",
+      "url": "https://gdal.org/en/stable/programs/gdalinfo.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdalinfo"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdal-translate",
+      "title": "gdal_translate",
+      "url": "https://gdal.org/en/stable/programs/gdal_translate.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdal_translate"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdalbuildvrt",
+      "title": "gdalbuildvrt",
+      "url": "https://gdal.org/en/stable/programs/gdalbuildvrt.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdalbuildvrt"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdaladdo",
+      "title": "gdaladdo",
+      "url": "https://gdal.org/en/stable/programs/gdaladdo.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdaladdo"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdal-calc",
+      "title": "gdal_calc",
+      "url": "https://gdal.org/en/stable/programs/gdal_calc.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdal_calc"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdal-contour",
+      "title": "gdal_contour",
+      "url": "https://gdal.org/en/stable/programs/gdal_contour.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdal_contour"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdal-rasterize",
+      "title": "gdal_rasterize",
+      "url": "https://gdal.org/en/stable/programs/gdal_rasterize.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdal_rasterize"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdal-polygonize",
+      "title": "gdal_polygonize",
+      "url": "https://gdal.org/en/stable/programs/gdal_polygonize.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdal_polygonize"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdal-fillnodata",
+      "title": "gdal_fillnodata",
+      "url": "https://gdal.org/en/stable/programs/gdal_fillnodata.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdal_fillnodata"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdal-sieve",
+      "title": "gdal_sieve",
+      "url": "https://gdal.org/en/stable/programs/gdal_sieve.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdal_sieve"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdal-grid",
+      "title": "gdal_grid",
+      "url": "https://gdal.org/en/stable/programs/gdal_grid.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdal_grid"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdaltransform",
+      "title": "gdaltransform",
+      "url": "https://gdal.org/en/stable/programs/gdaltransform.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdaltransform"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdaltindex",
+      "title": "gdaltindex",
+      "url": "https://gdal.org/en/stable/programs/gdaltindex.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdaltindex"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdalmdiminfo",
+      "title": "gdalmdiminfo",
+      "url": "https://gdal.org/en/stable/programs/gdalmdiminfo.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdalmdiminfo"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdalmdimtranslate",
+      "title": "gdalmdimtranslate",
+      "url": "https://gdal.org/en/stable/programs/gdalmdimtranslate.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdalmdimtranslate"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-ogrinfo",
+      "title": "ogrinfo",
+      "url": "https://gdal.org/en/stable/programs/ogrinfo.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "ogrinfo"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-ogrtindex",
+      "title": "ogrtindex",
+      "url": "https://gdal.org/en/stable/programs/ogrtindex.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "ogrtindex"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdallocationinfo",
+      "title": "gdallocationinfo",
+      "url": "https://gdal.org/en/stable/programs/gdallocationinfo.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdallocationinfo"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-nearblack",
+      "title": "nearblack",
+      "url": "https://gdal.org/en/stable/programs/nearblack.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "nearblack"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdaldem",
+      "title": "gdaldem",
+      "url": "https://gdal.org/en/stable/programs/gdaldem.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdaldem"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdal-raster-slope",
+      "title": "gdal raster slope",
+      "url": "https://gdal.org/en/stable/programs/gdal_raster_slope.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdal raster slope"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdal-raster-hillshade",
+      "title": "gdal raster hillshade",
+      "url": "https://gdal.org/en/stable/programs/gdal_raster_hillshade.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdal raster hillshade"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdal-raster-zonal-stats",
+      "title": "gdal raster zonal stats",
+      "url": "https://gdal.org/en/stable/programs/gdal_raster_zonal_stats.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdal raster zonal stats"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdal-vector-buffer",
+      "title": "gdal vector buffer",
+      "url": "https://gdal.org/en/stable/programs/gdal_vector_buffer.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdal vector buffer"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdal-vector-simplify",
+      "title": "gdal vector simplify",
+      "url": "https://gdal.org/en/stable/programs/gdal_vector_simplify.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdal vector simplify"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdal-vector-clip",
+      "title": "gdal vector clip",
+      "url": "https://gdal.org/en/stable/programs/gdal_vector_clip.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdal vector clip"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdal-gdal-vector-dissolve",
+      "title": "gdal vector dissolve",
+      "url": "https://gdal.org/en/stable/programs/gdal_vector_dissolve.html",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "gdal vector dissolve"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "gee-images",
+      "title": "images",
+      "url": "https://developers.google.com/earth-engine/guides/images",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "images"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "gee-image-overview",
+      "title": "ee.image",
+      "url": "https://developers.google.com/earth-engine/guides/image_overview",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "ee.image"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "gee-image-visualization",
+      "title": "visualization",
+      "url": "https://developers.google.com/earth-engine/guides/image_visualization",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "visualization"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "gee-image-metadata",
+      "title": "metadata",
+      "url": "https://developers.google.com/earth-engine/guides/image_metadata",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "metadata"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "gee-image-math",
+      "title": "image math",
+      "url": "https://developers.google.com/earth-engine/guides/image_math",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "image math"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "gee-image-convolutions",
+      "title": "convolution",
+      "url": "https://developers.google.com/earth-engine/guides/image_convolutions",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "convolution"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "gee-image-morph",
+      "title": "morphological",
+      "url": "https://developers.google.com/earth-engine/guides/image_morph",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "morphological"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "gee-image-gradients",
+      "title": "gradient",
+      "url": "https://developers.google.com/earth-engine/guides/image_gradients",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "gradient"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "gee-image-cumulative-cost",
+      "title": "cumulative cost",
+      "url": "https://developers.google.com/earth-engine/guides/image_cumulative_cost",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "cumulative cost"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "gee-ic-info",
+      "title": "imagecollection",
+      "url": "https://developers.google.com/earth-engine/guides/ic_info",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "imagecollection"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "gee-ic-filtering",
+      "title": "filter",
+      "url": "https://developers.google.com/earth-engine/guides/ic_filtering",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "filter"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "gee-ic-mapping",
+      "title": "mapping",
+      "url": "https://developers.google.com/earth-engine/guides/ic_mapping",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "mapping"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "gee-ic-reducing",
+      "title": "reducers",
+      "url": "https://developers.google.com/earth-engine/guides/ic_reducing",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "reducers"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "gee-reducers-intro",
+      "title": "reducers",
+      "url": "https://developers.google.com/earth-engine/guides/reducers_intro",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "reducers"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "gee-projections",
+      "title": "projection",
+      "url": "https://developers.google.com/earth-engine/guides/projections",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "projection"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "gee-scale",
+      "title": "scale",
+      "url": "https://developers.google.com/earth-engine/guides/scale",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "scale"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "gee-terrain",
+      "title": "terrain",
+      "url": "https://developers.google.com/earth-engine/guides/terrain",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "terrain"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "gee-arrays-intro",
+      "title": "array",
+      "url": "https://developers.google.com/earth-engine/guides/arrays_intro",
+      "format": "html",
+      "version": "Publisher stable documentation, locally checksum-pinned",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial data processing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "array"
+      ]
+    }
+  ],
+  "reviewed_on": "2026-12-03",
+  "version": "geoai-expanded-task005-v1"
+}

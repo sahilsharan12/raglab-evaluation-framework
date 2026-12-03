@@ -1,0 +1,7 @@
+# 06. Query rewriting
+pipeline:
+  name: query-rewrite
+  dense_backend: numpy
+dense:
+  generation:
+    context_window: 8192

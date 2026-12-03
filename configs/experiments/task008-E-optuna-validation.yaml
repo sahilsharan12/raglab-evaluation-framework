@@ -1,0 +1,28 @@
+study_name: task008-validation
+trials: 12
+timeout_seconds: 1200
+trial_timeout_seconds: 90
+relevance_thresholds:
+  hybrid:
+  - 0.0
+  - 0.025
+  dense:
+  - 0.15
+  - 0.65
+  hybrid-rerank:
+  - -3
+  - 4
+matrix:
+  base_config: configs/experiments/task008-base.yaml
+  challenge: null
+  max_cases_per_dataset: 16
+  prepared_validation:
+  - data/benchmarks/prepared/task005-v1/geoai/validation
+  - data/benchmarks/prepared/task005-v1/squad/validation
+  experiments:
+  - id: dense
+    architecture: dense
+  - id: hybrid
+    architecture: hybrid
+  - id: hybrid-rerank
+    architecture: hybrid-rerank

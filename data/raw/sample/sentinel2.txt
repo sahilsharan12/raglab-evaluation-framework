@@ -1,0 +1,15 @@
+Sentinel-2 is an Earth observation mission under the
+Copernicus programme.
+
+The Multispectral Instrument captures imagery across
+13 spectral bands.
+
+Band 2 represents blue light, Band 3 represents green
+light, Band 4 represents red light, and Band 8 represents
+near-infrared radiation.
+
+Bands 2, 3, 4 and 8 have a spatial resolution of 10 metres.
+
+Sentinel-2 imagery is used for agricultural monitoring,
+vegetation assessment, land cover classification and
+disaster management.

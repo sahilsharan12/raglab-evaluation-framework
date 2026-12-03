@@ -1,0 +1,13 @@
+Landsat 8 was launched on February 11, 2013.
+
+It carries the Operational Land Imager (OLI) and
+Thermal Infrared Sensor (TIRS).
+
+Most multispectral bands have a spatial resolution
+of 30 metres. The panchromatic band has a spatial
+resolution of 15 metres.
+
+Landsat 8 has a repeat cycle of 16 days.
+
+Landsat imagery is widely used for land use mapping,
+urban growth analysis and environmental monitoring.

@@ -1,0 +1,122 @@
+RAGLAB WORKBENCH — HOW THE CURRENT UI WORKS AND WHY
+
+QUICK START
+From the repo root run 'bash scripts/workbench.sh start'. Open the dashboard at
+http://127.0.0.1:8501. FastAPI's interactive docs are at
+http://127.0.0.1:8000/docs and local MLflow is at http://127.0.0.1:5000.
+Use 'bash scripts/workbench.sh status' to see the processes and
+'bash scripts/workbench.sh stop' to stop them.
+
+THE COMPLETE FLOW
+1. Preparation turns approved source documents into canonical UTF-8 text and
+   records source metadata and checksums. Source and chunk IDs allow evidence
+   to be traced back. A benchmark dataset adds questions, references, and
+   expected evidence separately from the searchable corpus.
+2. Streamlit displays controls and sends typed requests to FastAPI. FastAPI
+   validates the architecture, local model, corpus and execution limits. The
+   UI and the engine use the same registered architectures as the CLI.
+3. The selected chunker returns overlapping passages with original character
+   offsets. Fixed creates predictable windows. Recursive looks for natural
+   text boundaries. Semantic looks for changes in meaning. Parent-child
+   retrieves a short match and sends its larger parent context to generation.
+4. Retrieval ranks chunks. Dense uses embeddings for semantic similarity,
+   sparse uses BM25 for keyword matches, and hybrid combines the two. Reranking
+   and multi-step architectures may spend extra work to improve the candidates.
+   Top-k controls the number selected for an answer. Candidate count controls
+   how much evidence some configurations consider before that final selection.
+5. The generator uses the question and retrieved context to produce an answer.
+   Citation IDs are checked against retrieved chunks. A valid citation points
+   to a retrieved passage. Citation support asks whether that passage actually
+   backs the claim. Check both when correctness matters.
+6. Interactive calls return the answer, evidence, provenance and telemetry.
+   Longer benchmarks and optimization use a bounded background worker and a
+   SQLite job journal. The API can report progress and request cancellation.
+   A resumable comparison uses its committed checkpoints.
+7. Evaluation reads stored results. Reference answers are available to the
+   evaluator. They stay out of generation prompts. The workbench exposes
+   development and validation runs, and guards frozen held-out artifacts.
+
+THE NINE PAGES
+
+1. OVERVIEW
+   Check which services, models, and corpora are available. Review recent runs
+   and the chart of recorded retrieval results. Use Overview to see whether
+   the system is ready and whether there is evaluation history to inspect.
+   A development smoke chart reflects its small sample.
+
+2. RAG PLAYGROUND
+   Select a corpus, architecture, embedding model, generator and chunking
+   strategy. Adjust size and overlap in characters and set top-k. Ask a
+   concrete question. Try the bundled Sentinel-2 Band 8 question in Sample.
+   Open the citations and retrieved passages first. Ranking scores describe
+   retrieval under that particular method. They are not calibrated answer
+   confidence. Inspect source provenance, latency, available token counters
+   and the execution trace when evidence looks wrong or a query runs slowly.
+
+3. ARCHITECTURE LAB
+   Compare multiple architectures with the same question, corpus, and shared
+   settings. Read each answer and its evidence side by side. Compare latency,
+   output tokens where available, and LLM calls. This isolates the retrieval
+   architecture choice as much as the architecture permits. For measured
+   reference-based scores, queue a bounded development or validation benchmark.
+
+4. MODEL LAB
+   Compare embedding models, generation models, or chunking strategies on a
+   common set of cases. Choose one comparison axis at a time. The model table
+   shows availability, backend and revision where available. An unavailable
+   model such as Llama is marked explicitly. An embedding change can require
+   rebuilding the index because it changes the vector space. A generation
+   change can affect wording, grounding and latency.
+
+5. EVALUATION
+   Pick a stored run and filter by dataset. Recall asks how much labeled
+   evidence was retrieved. Evidence-group Recall gives credit for equivalent
+   supporting passages, and complete evidence retrieval requires every
+   independently required group. Exact-span Recall tracks strict matching.
+   MRR reflects how early the first relevant result appeared. Inspect answer
+   and grounding metrics, citation support, numerical correctness, abstention
+   counts, latency and tokens where present. Use the per-case view to diagnose
+   a bad result. Download CSV or JSON for offline analysis. Native LLM-judge
+   outputs and provisional AI-assisted labels are not human verification.
+   N/A indicates a metric was unavailable or inapplicable.
+
+6. EXPERIMENTS
+   See queued, running, completed, failed, cancelled or interrupted jobs. Use
+   cancel or resume where the selected job supports it. Compare configuration
+   fingerprints, aggregate results, and any recorded MLflow parent and child
+   runs. Export stored results. New workbench jobs have their own journal and
+   artifact directories. The MLflow link opens the local tracking UI for runs
+   already recorded there. This page answers what ran, under which settings,
+   and where the result is stored.
+
+7. OPTIMIZATION
+   Inspect Optuna trials, parameters, objective values and the Pareto front.
+   Queue a bounded retrieval-only optimization job on eligible development or
+   validation cases. Pareto choices represent observed trade-offs, such as
+   better evidence coverage versus lower latency. Compare with a stable
+   baseline on validation before choosing settings for a final evaluation.
+   The best observed trial is specific to the selected data and budget.
+
+8. DATASETS
+   Inspect corpus and dataset availability, counts, fingerprints, evidence
+   provenance, licensing notes, and extraction exclusions. Prepared validation
+   cases support tuning. Held-out counts are metadata in the current UI.
+   HotpotQA and the prepared RAGBench slice are related, so keep their results
+   separate when reporting. Provisional GeoAI labels are AI-assisted. The
+   stock corpus selector supports Sample and GeoAI. See the 100-PDF guide for
+   the separate CLI route and a custom corpus registration plan.
+
+9. SYSTEM MONITOR
+   Check CPU, RAM, GPU/VRAM when available, cache and disk usage, Ollama,
+   MLflow and local job status. N/A means a reading was unavailable. Use this
+   page to diagnose startup issues or see if an inference job is already
+   using resources. A slower first query can include model loading or index
+   preparation. Inspect indexing and query timings to distinguish them.
+
+A WALKTHROUGH TO TRY
+Open Overview and check readiness. Ask the bundled Sentinel-2 question in
+Playground, open its cited passage, then compare Dense and Sparse in
+Architecture Lab. Open Evaluation on an existing development run and inspect
+one case and its retrieval metrics. Check Experiments for the matching
+configuration. Use System Monitor if the response is slow. Keep the dashboard
+and supporting services on loopback for local single-user use.

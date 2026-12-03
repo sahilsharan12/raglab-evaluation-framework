@@ -1,0 +1,373 @@
+{
+  "version": "geoai-pilot-v1",
+  "reviewed_on": "2026-12-01",
+  "documents": [
+    {
+      "source": "nasa",
+      "publisher": "NASA Earthdata",
+      "slug": "earth-observation-data-basics",
+      "title": "Earth Observation Data Basics",
+      "url": "https://www.earthdata.nasa.gov/learn/earth-observation-data-basics",
+      "format": "html",
+      "version": "unknown",
+      "publication_date": "unknown",
+      "topics": [
+        "optical remote sensing",
+        "satellite sensors"
+      ],
+      "license": "NASA use guidelines; third-party rights may apply",
+      "terms_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "reuse": "conditional",
+      "restrictions": "Credit NASA and credited authors. Review third-party content and NASA identifiers separately.",
+      "currency": "unknown",
+      "content_markers": [
+        "remote sensing"
+      ]
+    },
+    {
+      "source": "nasa",
+      "publisher": "NASA Earthdata",
+      "slug": "spaceborne-sar",
+      "title": "What is Synthetic Aperture Radar?",
+      "url": "https://www.earthdata.nasa.gov/learn/earth-observation-data-basics/sar",
+      "format": "html",
+      "version": "unknown",
+      "publication_date": "unknown",
+      "topics": [
+        "SAR remote sensing",
+        "image preprocessing"
+      ],
+      "license": "NASA use guidelines; third-party rights may apply",
+      "terms_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "reuse": "conditional",
+      "restrictions": "Credit NASA and credited authors. Review third-party content and NASA identifiers separately.",
+      "currency": "unknown",
+      "content_markers": [
+        "synthetic aperture radar"
+      ]
+    },
+    {
+      "source": "usgs",
+      "publisher": "U.S. Geological Survey Landsat Missions",
+      "slug": "landsat-collection-2-level-2",
+      "title": "Landsat Collection 2 Level-2 Science Products",
+      "url": "https://pubs.usgs.gov/fs/2021/3055/fs20213055.pdf",
+      "format": "pdf",
+      "version": "Fact Sheet 2021-3055",
+      "publication_date": "2021-11",
+      "topics": [
+        "optical remote sensing",
+        "image preprocessing",
+        "spatial resolution"
+      ],
+      "license": "U.S. public domain for USGS-authored material",
+      "terms_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+      "reuse": "conditional",
+      "restrictions": "Credit USGS. Review copyright notices and third-party illustrations before redistribution.",
+      "currency": "versioned",
+      "content_markers": [
+        "collection 2",
+        "surface reflectance"
+      ]
+    },
+    {
+      "source": "usgs",
+      "publisher": "U.S. Geological Survey Landsat Missions",
+      "slug": "landsat-vegetation-water-indices",
+      "title": "Interior Least Tern Sandbar Habitat Nesting Measurements from Landsat Thematic Mapper Imagery",
+      "url": "https://pubs.usgs.gov/ds/1098/ds1098.pdf",
+      "format": "pdf",
+      "version": "Data Series 1098",
+      "publication_date": "2018-12-21",
+      "topics": [
+        "vegetation indices",
+        "water indices",
+        "satellite bands"
+      ],
+      "license": "U.S. public domain for USGS-authored material",
+      "terms_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+      "reuse": "conditional",
+      "restrictions": "Credit USGS. Review copyright notices and third-party illustrations before redistribution.",
+      "currency": "versioned",
+      "content_markers": [
+        "ndvi",
+        "mndwi"
+      ]
+    },
+    {
+      "source": "copernicus",
+      "publisher": "European Space Agency Copernicus SentiWiki",
+      "slug": "sentinel-1-products",
+      "title": "S1 Products",
+      "url": "https://sentiwiki.copernicus.eu/web/s1-products",
+      "format": "html",
+      "version": "unknown",
+      "publication_date": "unknown",
+      "topics": [
+        "SAR remote sensing",
+        "image preprocessing"
+      ],
+      "license": "ESA SentiWiki Terms and Conditions",
+      "terms_url": "https://sentiwiki.copernicus.eu/web/terms-and-conditions",
+      "reuse": "local-copy-only",
+      "restrictions": "Non-commercial local copying with ESA credit. Redistribution and derivatives require permission. Hold for downstream corpus preparation.",
+      "currency": "unknown",
+      "content_markers": [
+        "ground range detected"
+      ]
+    },
+    {
+      "source": "copernicus",
+      "publisher": "European Space Agency Copernicus SentiWiki",
+      "slug": "sentinel-2-mission",
+      "title": "S2 Mission",
+      "url": "https://sentiwiki.copernicus.eu/web/s2-mission",
+      "format": "html",
+      "version": "unknown",
+      "publication_date": "unknown",
+      "topics": [
+        "optical remote sensing",
+        "satellite bands",
+        "spatial resolution"
+      ],
+      "license": "ESA SentiWiki Terms and Conditions",
+      "terms_url": "https://sentiwiki.copernicus.eu/web/terms-and-conditions",
+      "reuse": "local-copy-only",
+      "restrictions": "Non-commercial local copying with ESA credit. Redistribution and derivatives require permission. Hold for downstream corpus preparation.",
+      "currency": "unknown",
+      "content_markers": [
+        "multi-spectral"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "supervised-classification",
+      "title": "Supervised classification",
+      "url": "https://developers.google.com/earth-engine/guides/classification",
+      "format": "html",
+      "version": "unknown",
+      "publication_date": "unknown",
+      "topics": [
+        "LULC classification",
+        "geospatial machine learning",
+        "image preprocessing"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "supervised classification",
+        "confusion matrix"
+      ]
+    },
+    {
+      "source": "gee",
+      "publisher": "Google Earth Engine",
+      "slug": "resample-and-reduce-resolution",
+      "title": "Resample and reduce resolution",
+      "url": "https://developers.google.com/earth-engine/guides/resample",
+      "format": "html",
+      "version": "unknown",
+      "publication_date": "unknown",
+      "topics": [
+        "resampling",
+        "spatial resolution",
+        "coordinate reference systems"
+      ],
+      "license": "CC BY 4.0 for page content; Apache 2.0 for code samples unless noted",
+      "terms_url": "https://developers.google.com/terms/site-policies",
+      "reuse": "conditional",
+      "restrictions": "Provide attribution and preserve notices. Third-party content and Google brand features may be excluded.",
+      "currency": "unknown",
+      "content_markers": [
+        "nearest neighbor",
+        "reduceresolution"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "gdalwarp",
+      "title": "gdalwarp",
+      "url": "https://gdal.org/en/stable/programs/gdalwarp.html",
+      "format": "html",
+      "version": "stable channel",
+      "publication_date": "unknown",
+      "topics": [
+        "raster processing",
+        "coordinate reference systems",
+        "resampling"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "mosaicing",
+        "reprojection"
+      ]
+    },
+    {
+      "source": "gdal",
+      "publisher": "OSGeo GDAL",
+      "slug": "ogr2ogr",
+      "title": "ogr2ogr",
+      "url": "https://gdal.org/en/stable/programs/ogr2ogr.html",
+      "format": "html",
+      "version": "stable channel",
+      "publication_date": "unknown",
+      "topics": [
+        "vector processing",
+        "coordinate reference systems"
+      ],
+      "license": "MIT-style license for GDAL and associated documentation, subject to individual notices",
+      "terms_url": "https://gdal.org/en/stable/license.html",
+      "reuse": "conditional",
+      "restrictions": "Retain applicable copyright and permission notices.",
+      "currency": "versioned",
+      "content_markers": [
+        "converts simple features"
+      ]
+    },
+    {
+      "source": "rasterio",
+      "publisher": "Rasterio project",
+      "slug": "reprojection",
+      "title": "Reprojection",
+      "url": "https://rasterio.readthedocs.io/en/stable/topics/reproject.html",
+      "format": "html",
+      "version": "1.4.4 (stable channel at review)",
+      "publication_date": "unknown",
+      "topics": [
+        "coordinate reference systems",
+        "raster processing"
+      ],
+      "license": "BSD-3-Clause project license; individual content notices may apply",
+      "terms_url": "https://github.com/rasterio/rasterio/blob/main/LICENSE.txt",
+      "reuse": "conditional",
+      "restrictions": "Retain copyright, license conditions, and disclaimer. Review third-party content separately.",
+      "currency": "versioned",
+      "content_markers": [
+        "calculate_default_transform"
+      ]
+    },
+    {
+      "source": "rasterio",
+      "publisher": "Rasterio project",
+      "slug": "resampling",
+      "title": "Resampling",
+      "url": "https://rasterio.readthedocs.io/en/stable/topics/resampling.html",
+      "format": "html",
+      "version": "1.4.4 (stable channel at review)",
+      "publication_date": "unknown",
+      "topics": [
+        "resampling",
+        "raster processing"
+      ],
+      "license": "BSD-3-Clause project license; individual content notices may apply",
+      "terms_url": "https://github.com/rasterio/rasterio/blob/main/LICENSE.txt",
+      "reuse": "conditional",
+      "restrictions": "Retain copyright, license conditions, and disclaimer. Review third-party content separately.",
+      "currency": "versioned",
+      "content_markers": [
+        "upsampling",
+        "downsampling"
+      ]
+    },
+    {
+      "source": "torchgeo",
+      "publisher": "TorchGeo project",
+      "slug": "semantic-segmentation",
+      "title": "SemanticSegmentation",
+      "url": "https://docs.torchgeo.org/en/stable/api/tasks/SemanticSegmentation.html",
+      "format": "html",
+      "version": "0.10.1 (stable channel at review)",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial deep learning",
+        "LULC classification"
+      ],
+      "license": "MIT project license; third-party assets may differ",
+      "terms_url": "https://github.com/torchgeo/torchgeo/blob/main/LICENSE",
+      "reuse": "conditional",
+      "restrictions": "Retain copyright and permission notice. Dataset and model licenses are separate.",
+      "currency": "versioned",
+      "content_markers": [
+        "semantic segmentation",
+        "backbone"
+      ]
+    },
+    {
+      "source": "torchgeo",
+      "publisher": "TorchGeo project",
+      "slug": "transforms",
+      "title": "torchgeo.transforms",
+      "url": "https://docs.torchgeo.org/en/stable/api/transforms.html",
+      "format": "html",
+      "version": "0.10.1 (stable channel at review)",
+      "publication_date": "unknown",
+      "topics": [
+        "geospatial deep learning",
+        "vegetation indices",
+        "water indices"
+      ],
+      "license": "MIT project license; third-party assets may differ",
+      "terms_url": "https://github.com/torchgeo/torchgeo/blob/main/LICENSE",
+      "reuse": "conditional",
+      "restrictions": "Retain copyright and permission notice. Dataset and model licenses are separate.",
+      "currency": "versioned",
+      "content_markers": [
+        "normalizeddifferenceindex"
+      ]
+    },
+    {
+      "source": "snap",
+      "publisher": "ESA STEP SNAP Online Help",
+      "slug": "range-doppler-terrain-correction",
+      "title": "Range Doppler Terrain Correction",
+      "url": "https://step.esa.int/main/wp-content/help/versions/14.0.0/snap-toolboxes/eu.esa.microwavetbx.sar.op.sar.processing.ui/operators/RangeDopplerGeocodingOp.html",
+      "format": "html",
+      "version": "14.0.0",
+      "publication_date": "unknown",
+      "topics": [
+        "SAR remote sensing",
+        "image preprocessing"
+      ],
+      "license": "SNAP Microwave Toolbox is GPL-3.0; standalone web help redistribution not verified",
+      "terms_url": "https://www.esa.int/terms-and-conditions/",
+      "reuse": "local-copy-only",
+      "restrictions": "Retain as a personal non-commercial local copy. Review documentation-specific and third-party asset rights before extraction or redistribution.",
+      "currency": "versioned",
+      "content_markers": [
+        "range doppler",
+        "orthorectification"
+      ]
+    },
+    {
+      "source": "snap",
+      "publisher": "ESA STEP SNAP Online Help",
+      "slug": "speckle-filter",
+      "title": "Speckle Filter",
+      "url": "https://step.esa.int/main/wp-content/help/versions/14.0.0/snap-toolboxes/eu.esa.microwavetbx.sar.op.sar.processing.ui/operators/SpeckleFilterOp.html",
+      "format": "html",
+      "version": "14.0.0",
+      "publication_date": "unknown",
+      "topics": [
+        "SAR remote sensing",
+        "image preprocessing"
+      ],
+      "license": "SNAP Microwave Toolbox is GPL-3.0; standalone web help redistribution not verified",
+      "terms_url": "https://www.esa.int/terms-and-conditions/",
+      "reuse": "local-copy-only",
+      "restrictions": "Retain as a personal non-commercial local copy. Review documentation-specific and third-party asset rights before extraction or redistribution.",
+      "currency": "versioned",
+      "content_markers": [
+        "speckle"
+      ]
+    }
+  ]
+}

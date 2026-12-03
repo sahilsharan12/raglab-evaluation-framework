@@ -1,0 +1,15 @@
+The Normalized Difference Vegetation Index (NDVI)
+is used to assess vegetation conditions.
+
+NDVI is calculated as (NIR - RED) / (NIR + RED).
+
+NDVI values range from -1 to +1.
+
+Higher positive NDVI values generally indicate
+healthy and dense vegetation.
+
+For Sentinel-2, NDVI is calculated using Band 8
+and Band 4.
+
+For Landsat 8, NDVI is calculated using Band 5
+and Band 4.

@@ -1,0 +1,41 @@
+base_config: configs/experiments/task008-base.yaml
+challenge: null
+max_cases_per_dataset: 100
+prepared_validation:
+- data/benchmarks/prepared/task005-v1/squad/validation
+- data/benchmarks/prepared/task005-v1/hotpotqa/validation
+- data/benchmarks/prepared/task005-v1/ragbench/validation
+- data/benchmarks/prepared/task005-v1/geoai/validation
+max_run_seconds: 5400
+max_run_llm_calls: 2400
+experiments:
+- id: dense
+  architecture: dense
+- id: sparse
+  architecture: sparse
+- id: hybrid
+  architecture: hybrid
+- id: hybrid-rerank
+  architecture: hybrid-rerank
+- id: parent-child
+  architecture: parent-child
+- id: query-rewrite
+  architecture: query-rewrite
+- id: multi-query
+  architecture: multi-query
+- id: hyde
+  architecture: hyde
+- id: rag-fusion
+  architecture: rag-fusion
+- id: multi-hop
+  architecture: multi-hop
+- id: corrective
+  architecture: corrective
+- id: self-reflective
+  architecture: self-reflective
+- id: adaptive
+  architecture: adaptive
+- id: agentic
+  architecture: agentic
+- id: graph
+  architecture: graph

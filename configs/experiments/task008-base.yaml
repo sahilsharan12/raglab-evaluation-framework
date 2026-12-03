@@ -1,0 +1,7 @@
+pipeline:
+  cross_encoder_model: models/ms-marco-MiniLM-L6-v2/model.onnx
+  cross_encoder_tokenizer: models/ms-marco-MiniLM-L6-v2/tokenizer.json
+dense:
+  cache_dir: .cache/task008
+  generation:
+    context_window: 8192
